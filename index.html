@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SaiTech Software Pvt Ltd.</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    /* Attractive background with gradient and patterns */
+    background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+    color: #333;
+  }
+  header {
+    background-color: rgba(0, 51, 102, 0.8);
+    padding: 20px;
+    text-align: center;
+    position: relative;
+  }
+  /* Logo styling */
+  .logo {
+    max-width: 250px;
+    height: auto;
+    margin-bottom: 10px;
+  }
+  h1 {
+    color: #fff;
+    font-size: 36px;
+    margin: 10px 0 5px 0;
+  }
+  h2 {
+    color: #003366;
+  }
+  nav {
+    margin-top: 10px;
+  }
+  nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  /* Footer styling */
+  footer {
+    background-color: rgba(0, 51, 102, 0.8);
+    color: #fff;
+    text-align: center;
+    padding: 15px 20px;
+  }
+  /* Services styling */
+  .services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .service {
+    background-color: #fff;
+    padding: 20px;
+    flex: 1 1 calc(33% - 40px);
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+  }
+  /* Detailed services styling */
+  .detailed-services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .service-item {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    flex: 1 1 calc(50% - 40px);
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+  }
+  .service-item img {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+  }
+  /* Responsive adjustments */
+  @media(max-width: 768px){
+    .services {
+      flex-direction: column;
+    }
+    .service {
+      flex: 1 1 100%;
+    }
+    .service-item {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .service-item img {
+      margin-bottom: 10px;
+    }
+  }
+  /* Office address styling */
+  .office-address {
+    background-color: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <!-- Replace the src with your actual logo image URL -->
+  <img src="SaiTechLogoNew.jpg" alt="SaiTech Logo" class="logo" />
+  <h1>SaiTech Software Pvt Ltd.</h1>
+  <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>Welcome to SaiTech Software</h2>
+  <p>Your trusted partner in web development, Python programming, website creation, and digital marketing. We provide innovative solutions tailored to your needs.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service">
+      <h3>Web Development</h3>
+      <p>Custom website design and development to boost your online presence.</p>
+    </div>
+    <div class="service">
+      <h3>Python Programming</h3>
+      <p>Efficient Python solutions for automation, data analysis, and software development.</p>
+    </div>
+    <div class="service">
+      <h3>Digital Marketing</h3>
+      <p>Strategies to increase your reach and grow your business online.</p>
+    </div>
+  </div>
+</section>
+
+<section id="detailed-services">
+  <h2>Detailed Services</h2>
+  <div class="detailed-services">
+    <div class="service-item">
+      <img src="https://img.icons8.com/ios-filled/50/000000/web.png" alt="Web Development" />
+      <div>
+        <h4>Web Development</h4>
+        <ul>
+          <li>E-Commerce Development</li>
+          <li>Software Development</li>
+          <li>CMS Portal Design</li>
+          <li>Mobile App Development</li>
+          <li>Payment Gateway Integration</li>
+        </ul>
+      </div>
+    </div>
+    <div class="service-item">
+      <img src="https://img.icons8.com/ios-filled/50/000000/web-design.png" alt="Web Design" />
+      <div>
+        <h4>Web Design</h4>
+        <ul>
+          <li>Basic Website</li>
+          <li>Dynamic Development</li>
+          <li>Wordpress Development</li>
+          <li>Website Redesign</li>
+          <li>Website Maintenance</li>
+          <li>Logo Design</li>
+        </ul>
+      </div>
+    </div>
+    <div class="service-item">
+      <img src="https://img.icons8.com/ios-filled/50/000000/marketing.png" alt="Digital Marketing" />
+      <div>
+        <h4>Digital Marketing</h4>
+        <ul>
+          <li>Internet Marketing</li>
+          <li>SEO</li>
+          <li>SMM</li>
+          <li>Local SEO Services</li>
+          <li>E-Commerce Services</li>
+        </ul>
+      </div>
+    </div>
+    <div class="service-item">
+      <img src="https://img.icons8.com/ios-filled/50/000000/gear.png" alt="Other Services" />
+      <div>
+        <h4>Other Services</h4>
+        <ul>
+          <li>Domain Registration</li>
+          <li>Web / Linux Hosting</li>
+          <li>AWS, Azure, Google Cloud</li>
+          <li>Business Email-id</li>
+          <li>G-Suite New</li>
+          <li>Zoho Workplace New</li>
+          <li>SSL Certificate</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>SaiTech Software Pvt Ltd. is a startup dedicated to delivering high-quality software solutions. Our team is passionate about technology and committed to helping your business succeed in the digital world.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="office-address">
+    <h3>Our Office</h3>
+    <p><strong>Address:</strong> Lodha Amara, Wing W11, Flat No 902, Kolshet Road, Thane West</p>
+    <p><strong>Phone:</strong> 9082976538 / 7021771191</p>
+    <p><strong>Email:</strong> contact@saitech.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2024 SaiTech Software Pvt Ltd. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
